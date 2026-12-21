@@ -1,0 +1,8 @@
+{
+  "name": "Remix Himalayan Synergy Academia (HSA)",
+  "description": "Language training, culture readiness and overseas career pathways for Germany, Austria, and Japan from North Bengal and Nepal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
